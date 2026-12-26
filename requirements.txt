@@ -1,0 +1,20 @@
+# Tested with Python 3.14 on Windows 11 (CPU for the app; a Colab T4 GPU for fine-tuning).
+
+# App: search + answering (app.py, scripts/rag.py)
+streamlit==1.68.0
+numpy==2.5.2
+requests==2.34.2
+faiss-cpu==1.16.1
+sentence-transformers==6.3.0
+torch==2.14.0
+transformers==5.20.2
+
+# Evaluation: BM25 baseline (scripts/evaluate.py)
+rank-bm25==0.2.2
+
+# Data preparation: PDF extraction (scripts/data_prep.py extract)
+pymupdf==2.2
+
+# Fine-tuning (scripts/finetune.py train)
+datasets==5.2.0
+accelerate==1.16.0

@@ -1,0 +1,9 @@
+# secrets
+.env
+
+# large / regenerable artefacts
+models/
+index/
+__pycache__/
+.venv/
+*.log

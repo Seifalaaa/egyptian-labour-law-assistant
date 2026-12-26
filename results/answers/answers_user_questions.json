@@ -1,0 +1,4167 @@
+{
+ "answers": {
+  "1251b0a1ef047171": {
+   "id": "u01",
+   "question": "لو أنا شغال 9 ساعات في اليوم، هل ده قانوني؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل فردية ولا يخص أي من الفئات المستستثناة (مثل العاملين بأجهزة الدولة أو عمال الخدمة المنزلية)؛ لذا يسري عليه قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز تشغيل العامل تشغيلًا فعليًا أكثر من ثماني ساعات في اليوم، طبقًا لما تنص عليه المادة (١١٧) من قانون العمل. ولكن يجوز لصاحب العمل تشغيل العامل لفترات إضافية تجاوز الحد الأقصى لمواجهة ضرورات عمل غير عادية أو ظروف استثنائية، بشرط إبلاغ الجهة الإدارية المختصة خلال سبعة أيام بمبررات التشغيل الإضافي والمدة اللازمة، وفي هذه الحالة يستحق العامل أجرًا إضافيًا يحدد باتفاق العمل بحيث لا يقل عما يستحقه مضافًا إليه (٣٥٪) عن ساعة العمل النهارية أو (٧٠٪) عن ساعة العمل الليلية، وذلك طبقا للمادة (١٢١) من قانون العمل.",
+   "cited_articles": [
+    "labour-117",
+    "labour-121"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-117",
+     "role": "retrieved",
+     "label": "المادة (١١٧) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 2.83
+   }
+  },
+  "e0cc25d781b4143d": {
+   "id": "u02",
+   "question": "لو صاحب الشغل رفض يديني إجازتي السنوية، هل من حقه يعمل كده؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل في القطاع الخاص وإجازة سنوية، وهي من أمور العمل التي تسري عليها أحكام قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يحدد صاحب العمل مواعيد الإجازة السنوية حسب مقتضيات العمل وظروفه، ولا يجوز قطعها إلا لأسباب قوية تقتضيها مصلحة العمل طبقا لما ورد في المادة (١٢٥) من قانون العمل. ولا يجوز للعامل النزول عن إجازته، ويلتزم بالقيام بها فى التاريخ والمدة اللذين حددهما صاحب العمل وتم إخطاره بهما، وإذا رفض العامل كتابة القيام بالإجازة سقط حقه فى اقتضاء مقابلها، طبقًا للمادة (١٢٥) من قانون العمل.",
+   "cited_articles": [
+    "labour-125"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-127",
+     "role": "retrieved",
+     "label": "المادة (١٢٧) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-129",
+     "role": "retrieved",
+     "label": "المادة (١٢٩) من قانون العمل",
+     "gazette_pages": "56",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-124",
+     "role": "retrieved",
+     "label": "المادة (١٢٤) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 3.92
+   }
+  },
+  "d5f26642190c445e": {
+   "id": "u03",
+   "question": "هل صاحب الشغل يقدر يشغلني فترة اختبار من غير ما تكون محددة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السائل عامل لدى صاحب عمل خاص ولا ينتمي للفئات المستثناة.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز لصاحب العمل تعيين العامل تحت الاختبار لمدة غير محددة، حيث تحدد فترة الاختبار في عقد العمل لمدة لا تزيد على ثلاثة أشهر، ولا يجوز تعيين العامل تحت الاختبار أكثر من مرة واحدة لدى صاحب عمل واحد وفقاً لما نصت عليه المادة (٩٠) من قانون العمل.",
+   "cited_articles": [
+    "labour-90"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-90",
+     "role": "retrieved",
+     "label": "المادة (٩٠) من قانون العمل",
+     "gazette_pages": "43",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "issuance-6",
+     "role": "retrieved",
+     "label": "المادة السادسة من مواد الإصدار",
+     "gazette_pages": "3-4",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-126",
+     "role": "retrieved",
+     "label": "المادة (١٢٦) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-1",
+     "role": "retrieved",
+     "label": "المادة (١) من قانون العمل",
+     "gazette_pages": "6-11",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 6.93
+   }
+  },
+  "0ce7a393a8031934": {
+   "id": "u04",
+   "question": "لو واحدة حامل وبتشتغل، هل الشركة ممكن تجبرها تشتغل ساعات إضافية؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السائلة تعمل لدى صاحب العمل الخاص ولا تندرج تحت الفئات المستثناة وفق المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز لصاحب العمل إلزام العاملة الحامل بساعات عمل إضافية طوال مدة الحمل وحتى نهاية ستة أشهر من تاريخ الوضع، وفقاً لما نصت عليه المادة (٥٤) من قانون العمل.",
+   "cited_articles": [
+    "issuance-1",
+    "labour-54"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-56",
+     "role": "retrieved",
+     "label": "المادة (٥٦) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-54",
+     "role": "retrieved",
+     "label": "المادة (٥٤) من قانون العمل",
+     "gazette_pages": "31",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-59",
+     "role": "retrieved",
+     "label": "المادة (٥٩) من قانون العمل",
+     "gazette_pages": "33",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 9.49
+   }
+  },
+  "c090e024b194bd2d": {
+   "id": "u05",
+   "question": "لو اشتغلت 6 أيام متواصلين، هل لازم آخد يوم إجازة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل ولا ينطبق عليه أي استثناءات واردة في المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "نعم، يجب تنظيم العمل بالمنشأة بحيث يحصل كل عامل على راحة أسبوعية لا تقل عن أربع وعشرين ساعة كاملة بعد ستة أيام عمل متصلة على الأكثر، وتكون هذه الراحة الأسبوعية مدفوعة الأجر وفقاً لما نصت عليه المادة (١٢٠) من قانون العمل.",
+   "cited_articles": [
+    "labour-120"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-120",
+     "role": "retrieved",
+     "label": "المادة (١٢٠) من قانون العمل",
+     "gazette_pages": "52-53",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-124",
+     "role": "retrieved",
+     "label": "المادة (١٢٤) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.25,
+    "llm": 38.43
+   }
+  },
+  "da5fcc4897f54ae0": {
+   "id": "u06",
+   "question": "لو أنا عايز أسيب شغلي، لازم أبلغ الشركة قبلها بمدة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل لدى صاحب العمل الخاص ولا ينطبق عليه أي من استثناءات المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا كان عقد العمل غير محدد المدة ورغب أحد الطرفين في إنهاؤه، يجب عليه إخطار الطرف الآخر كتابة قبل الإنهاء بثلاثة أشهر وفقاً لما نصت عليه المادة (١٥٦) من قانون العمل.",
+   "cited_articles": [
+    "labour-156"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-156",
+     "role": "retrieved",
+     "label": "المادة (١٥٦) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-232",
+     "role": "retrieved",
+     "label": "المادة (٢٣٢) من قانون العمل",
+     "gazette_pages": "89",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-260",
+     "role": "retrieved",
+     "label": "المادة (٢٦٠) من قانون العمل",
+     "gazette_pages": "99",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-173",
+     "role": "retrieved",
+     "label": "المادة (١٧٣) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-167",
+     "role": "retrieved",
+     "label": "المادة (١٦٧) من قانون العمل",
+     "gazette_pages": "70",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 7.72
+   }
+  },
+  "8925d5a803fe2fa2": {
+   "id": "u07",
+   "question": "لو الشركة فصلتني من غير سبب مشروع، أقدر أطالب بتعويض؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السائل عامل يعمل لدى صاحب العمل ولا تنطبق عليه حالات الاستثناء.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا أنهى صاحب العمل العقد غير محدد المدة لسبب غير مشروع، كان للعامل الحق فى تعويض عما أصابه من ضرر بسبب هذا الإنهاء بما لا يقل عن أجر شهرين عن كل سنة من سنوات الخدمة، ولا يخل ذلك بحق العامل فى المطالبة بباقى حقوقه المقررة قانونًا، وذلك طبقًا لما نصت عليه المادة (١٦٥) من قانون العمل.",
+   "cited_articles": [
+    "labour-165"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-165",
+     "role": "retrieved",
+     "label": "المادة (١٦٥) من قانون العمل",
+     "gazette_pages": "69",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-150",
+     "role": "retrieved",
+     "label": "المادة (١٥٠) من قانون العمل",
+     "gazette_pages": "65",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-241",
+     "role": "retrieved",
+     "label": "المادة (٢٤١) من قانون العمل",
+     "gazette_pages": "91",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-148",
+     "role": "retrieved",
+     "label": "المادة (١٤٨) من قانون العمل",
+     "gazette_pages": "63-64",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-151",
+     "role": "retrieved",
+     "label": "المادة (١٥١) من قانون العمل",
+     "gazette_pages": "65-66",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 2.22
+   }
+  },
+  "78e58b534c513f68": {
+   "id": "u08",
+   "question": "لو صاحب الشغل طلب مني أشتغل ساعات زيادة، هل من حقي أرفض أو أطلب مقابل؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السائل عامل لدى صاحب عمل خاص ولا ينتمي للفئات المستثناة.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يجوز لصاحب العمل تشغيل العامل ساعات إضافية لمواجهة ضرورات عمل غير عادية أو ظروف استثنائية، ويستحق العامل في هذه الحالة -بجانب أجره عن ساعات العمل الأصلية- أجرًا إضافيًا يتم الاتفاق عليه في عقد العمل الفردي أو الجماعي، بحيث لا يقل عن الأجر المستحق مضافًا إليه (٣٥٪) عن ساعة العمل النهارية، و(٧٠٪) عن ساعة العمل الليلية محسوبة على أساس أجر ساعة عمله الأصلية. فإذا وقع التشغيل في يوم الراحة استحق العامل مثل أجره تعويضًا عن هذا اليوم ويمنحه صاحب العمل يومًا آخر عوضًا عنه خلال الأسبوع التالي، وذلك وفقًا لما نصت عليه المادة (١٢١) من قانون العمل. ولا يجوز في جميع الأحوال أن تزيد ساعات وجود العامل بالمنشأة على اثنتي عشرة ساعة طبقًا لذات المادة.",
+   "cited_articles": [
+    "labour-121"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-123",
+     "role": "retrieved",
+     "label": "المادة (١٢٣) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-110",
+     "role": "retrieved",
+     "label": "المادة (١١٠) من قانون العمل",
+     "gazette_pages": "50",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-96",
+     "role": "retrieved",
+     "label": "المادة (٩٦) من قانون العمل",
+     "gazette_pages": "45-46",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.25,
+    "llm": 7.18
+   }
+  },
+  "8506a704754bb603": {
+   "id": "u09",
+   "question": "لو أنا شغال في شركة من غير عقد مكتوب، هل كده معنديش حقوق؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل لدى صاحب العمل الخاص ولا ينتمي للفئات المستثناة مثل عمال الخدمة المنزلية أو العاملين بأجهزة الدولة.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا، عدم وجود عقد مكتوب لا يعني ضياع حقوقك؛ فإذا لم يوجد عقد مكتوب يكون لكل من العامل وصاحب العمل الحق في إثبات علاقة العمل، ومدتها، وجميع الحقوق المترتبة عليها بجميع طرق الإثبات، وذلك طبقًا لما نصت عليه المادة (٨٩) من قانون العمل. كما يُعتبر عقد العمل غير محدد المدة منذ إبرامه إذا كان غير مكتوب وفقًا للمادة (٨٨) من قانون العمل.",
+   "cited_articles": [
+    "labour-88",
+    "labour-89"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-75",
+     "role": "retrieved",
+     "label": "المادة (٧٥) من قانون العمل",
+     "gazette_pages": "37",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-89",
+     "role": "retrieved",
+     "label": "المادة (٨٩) من قانون العمل",
+     "gazette_pages": "43",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-97",
+     "role": "retrieved",
+     "label": "المادة (٩٧) من قانون العمل",
+     "gazette_pages": "46",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-99",
+     "role": "retrieved",
+     "label": "المادة (٩٩) من قانون العمل",
+     "gazette_pages": "46",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 3.15
+   }
+  },
+  "d5b500405f3d99c2": {
+   "id": "u10",
+   "question": "لو موظفة في إجازة وضع، هل الشركة تقدر تنهي عقدها؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بحقوق عاملة في القطاع الخاص أثناء إجازة الوضع، وهي فئة تخضع لأحكام قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يُحظر على صاحب العمل فصل العاملة أو إنهاء خدمتها أثناء إجازة الوضع، وذلك طبقاً للمادة (٥٥) من قانون العمل.",
+   "cited_articles": [
+    "labour-55"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-127",
+     "role": "retrieved",
+     "label": "المادة (١٢٧) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-173",
+     "role": "retrieved",
+     "label": "المادة (١٧٣) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-157",
+     "role": "retrieved",
+     "label": "المادة (١٥٧) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 7.02
+   }
+  },
+  "f132b26a137c862f": {
+   "id": "u11",
+   "question": "ما الحد الأقصى لساعات العمل الفعلية التي يجوز تشغيل العامل خلالها وفقًا لقانون العمل المصري رقم 14 لسنة 2025؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بساعات العمل للعاملين بالقطاع الخاص المخاطبين بأحكام قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز تشغيل العامل تشغيلاً فعليًا أكثر من ثمانى ساعات فى اليوم، أو ثمان وأربعين ساعة فى الأسبوع، ولا تدخل فيها الفترات المخصصة لتناول الطعام والراحة طبقاً للمادة (١١٧) من قانون العمل.",
+   "cited_articles": [
+    "labour-117"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-117",
+     "role": "retrieved",
+     "label": "المادة (١١٧) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-123",
+     "role": "retrieved",
+     "label": "المادة (١٢٣) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.25,
+    "llm": 3.05
+   }
+  },
+  "5a7291bf89692ccf": {
+   "id": "u12",
+   "question": "ما الشروط القانونية المتعلقة بإجازة الوضع التي تستحقها العاملة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بحقوق العاملة في إجازة الوضع وفقاً لقانون العمل ولا يندرج تحت الفئات المستثناء.",
+   "answerable": true,
+   "refused": false,
+   "answer": "تستحق العاملة إجازة وضع لمدة أربعة أشهر تشمل المدة التي تسبق الوضع والتي تليه، بشرط ألا تقل مدة هذه الإجازة بعد الوضع عن خمسة وأربعين يوماً، وأن تقدم شهادة طبية يوضح بها التاريخ الذي يرجح حصول الوضع فيه. وتكون هذه الإجازة مدفوعة الأجر وفقاً للمادة (٥٤) من قانون العمل، ولا تستحق العاملة هذه الإجازة لأكثر من ثلاث مرات طوال مدة خدمتها حسبما نصت عليه المادة (٥٤) من قانون العمل.",
+   "cited_articles": [
+    "labour-54"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-54",
+     "role": "retrieved",
+     "label": "المادة (٥٤) من قانون العمل",
+     "gazette_pages": "31",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-129",
+     "role": "retrieved",
+     "label": "المادة (١٢٩) من قانون العمل",
+     "gazette_pages": "56",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-57",
+     "role": "retrieved",
+     "label": "المادة (٥٧) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 37.87
+   }
+  },
+  "87451f37c088c656": {
+   "id": "u13",
+   "question": "ما المدة القانونية للإخطار عند إنهاء عقد العمل غير محدد المدة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل فردية في القطاع الخاص، ولا ينطبق عليه أي من استثناءات المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا كان عقد العمل غير محدد المدة، جاز لأي من طرفيه إنهاؤه بشرط أن يخطر الطرف الآخر كتابة قبل الإنهاء بثلاثة أشهر، وذلك طبقا لما نصت عليه المادة (١٥٦) من قانون العمل.",
+   "cited_articles": [
+    "labour-156"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-156",
+     "role": "retrieved",
+     "label": "المادة (١٥٦) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-164",
+     "role": "retrieved",
+     "label": "المادة (١٦٤) من قانون العمل",
+     "gazette_pages": "69",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-158",
+     "role": "retrieved",
+     "label": "المادة (١٥٨) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-160",
+     "role": "retrieved",
+     "label": "المادة (١٦٠) من قانون العمل",
+     "gazette_pages": "68",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 11.35
+   }
+  },
+  "1bc1f2a54476bb95": {
+   "id": "u14",
+   "question": "هل يجوز تحديد سن التقاعد للعامل بأقل من ستين عامًا؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل لدى صاحب عمل خاص ولا ينطبق عليه أي استثناء.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز تحديد سن للتقاعد تقل عن ستين سنة، وذلك وفقًا لما تنص عليه المادة (١٧١) من قانون العمل.",
+   "cited_articles": [
+    "labour-171"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-171",
+     "role": "retrieved",
+     "label": "المادة (١٧١) من قانون العمل",
+     "gazette_pages": "71",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-172",
+     "role": "retrieved",
+     "label": "المادة (١٧٢) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-28",
+     "role": "retrieved",
+     "label": "المادة (٢٨) من قانون العمل",
+     "gazette_pages": "21",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-61",
+     "role": "retrieved",
+     "label": "المادة (٦١) من قانون العمل",
+     "gazette_pages": "33",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-273",
+     "role": "retrieved",
+     "label": "المادة (٢٧٣) من قانون العمل",
+     "gazette_pages": "104",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 2.65
+   }
+  },
+  "8c942644a7774f39": {
+   "id": "u15",
+   "question": "ما الحكم القانوني إذا استمر العامل في أداء عمله دون وجود عقد عمل مكتوب؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "العامل يعمل لدى صاحب عمل خاص ولا ينطبق عليه أي استثناء.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا لم يوجد عقد مكتوب أو استمر الطرفان في تنفيذه بعد انتهاء مدته دون اتفاق مكتوب بينهما، يُعتبر عقد العمل غير محدد المدة منذ إبرامه طبقاً للمادة (٨٨) من قانون العمل. ويكون لكل من العامل وصاحب العمل الحق في إثبات علاقة العمل، ومدتها، وجميع الحقوق المترتبة عليها بطرق الإثبات كافة وفقاً للمادتين (٨٨) و(٨٩) من قانون العمل.",
+   "cited_articles": [
+    "labour-88",
+    "labour-89"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-1",
+     "role": "retrieved",
+     "label": "المادة (١) من قانون العمل",
+     "gazette_pages": "6-11",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-99",
+     "role": "retrieved",
+     "label": "المادة (٩٩) من قانون العمل",
+     "gazette_pages": "46",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-89",
+     "role": "retrieved",
+     "label": "المادة (٨٩) من قانون العمل",
+     "gazette_pages": "43",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-44",
+     "role": "retrieved",
+     "label": "المادة (٤٤) من قانون العمل",
+     "gazette_pages": "28",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.29,
+    "llm": 11.18
+   }
+  },
+  "65d0f909a999eb5d": {
+   "id": "u16",
+   "question": "ما الحقوق المقررة للعاملة بعد انتهاء إجازة الوضع؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بحقوق العاملة بعد إجازة الوضع في نطاق قانون العمل الخاص ولا ينطبق عليه أي استثناء.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقًا للمادة (٥٥) من قانون العمل، للعاملة بعد انتهاء إجازة الوضع الحق فى العودة إلى وظيفتها أو وظيفة مماثلة لها دون الإخلال بأية مزايا كانت مقررة لوظيفتها الأصلية. ويُحظر فصل العاملة أو إنهاء خدمتها عقب عودتها من هذه الإجازة، ما لم يثبت صاحب العمل أن الفصل أو إنهاء الخدمة لسبب مشروع.",
+   "cited_articles": [
+    "labour-55"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-54",
+     "role": "retrieved",
+     "label": "المادة (٥٤) من قانون العمل",
+     "gazette_pages": "31",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-31",
+     "role": "retrieved",
+     "label": "المادة (٣١) من قانون العمل",
+     "gazette_pages": "22",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-129",
+     "role": "retrieved",
+     "label": "المادة (١٢٩) من قانون العمل",
+     "gazette_pages": "56",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-120",
+     "role": "retrieved",
+     "label": "المادة (١٢٠) من قانون العمل",
+     "gazette_pages": "52-53",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.21,
+    "llm": 11.35
+   }
+  },
+  "b6e6250c9ef5b031": {
+   "id": "u17",
+   "question": "ما الضوابط القانونية للراحة الأسبوعية للعامل؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل لدى صاحب العمل الخاص ولا ينطبق عليه أي من استثناءات المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقًا لقانون العمل، يجب تنظيم العمل بالمنشأة بحيث يحصل كل عامل على راحة أسبوعية لا تقل عن أربع وعشرين ساعة كاملة بعد ستة أيام عمل متصلة على الأكثر، وتكون هذه الراحة مدفوعة الأجر في جميع الأحوال (المادة (١٢٠) من قانون العمل). واستثناءً من ذلك، يجوز في الأماكن البعيدة عن العمران أو في الأعمال التي تتطلب طبيعة العمل أو ظروف التشغيل استمرار العمل؛ تجميع الراحات الأسبوعية المستحقة للعامل عن مدة لا تجاوز ثمانية أسابيع، وتحدد لائحة تنظيم العمل والجزاءات قواعد الحصول على هذه الراحات المجمعة، بينما تضع المنشآت التي يقل عدد عمالها عن عشرة عمال قواعد تنظيمها وفقاً للقرارات التي تصدرها المنشأة، ويراعى في حساب مدة الراحات المجمعة أن تبدأ من ساعة وصول العمال إلى أقرب موقع به مواصلات وتنتهي ساعة العودة إليه (المادة (١٢٠) من قانون العمل). كما يجب على صاحب العمل أن يضع بالمداخل الرئيسية التي يستعملها العمال أو في مكان ظاهر بالمنشأة جدولاً ببيان يوم الراحة الأسبوعية وما يطرأ عليه من تعديل، مع إخطار الجهة الإدارية المختصة بصورة من الجدول أو التعديل خلال سبعة أيام من تنفيذه على الأكثر (المادة (١٢٢) من قانون العمل).",
+   "cited_articles": [
+    "labour-120",
+    "labour-122"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-120",
+     "role": "retrieved",
+     "label": "المادة (١٢٠) من قانون العمل",
+     "gazette_pages": "52-53",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-122",
+     "role": "retrieved",
+     "label": "المادة (١٢٢) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-117",
+     "role": "retrieved",
+     "label": "المادة (١١٧) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-31",
+     "role": "retrieved",
+     "label": "المادة (٣١) من قانون العمل",
+     "gazette_pages": "22",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.2,
+    "llm": 13.0
+   }
+  },
+  "b898589825051416": {
+   "id": "u18",
+   "question": "هل يجوز إنهاء عقد العمل بسبب إصابة العامل بعجز جزئي؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل فردية في القطاع الخاص، ولا يوجد ما يمنع تطبيقه.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا تنتهي علاقة العمل بإصابة العامل بعجز جزئي، إلا إذا ثبت عدم وجود عمل آخر لدى صاحب العمل يستطيع العامل أن يقوم به على وجه مرض. وإذا ثبت وجود عمل آخر، كان على صاحب العمل بناء على طلب العامل كتابة أن ينقله إلى ذلك العمل، وذلك وفقاً لما نصت عليه المادة (١٧٠) من قانون العمل.",
+   "cited_articles": [
+    "labour-170"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-170",
+     "role": "retrieved",
+     "label": "المادة (١٧٠) من قانون العمل",
+     "gazette_pages": "71",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-133",
+     "role": "retrieved",
+     "label": "المادة (١٣٣) من قانون العمل",
+     "gazette_pages": "57",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-241",
+     "role": "retrieved",
+     "label": "المادة (٢٤١) من قانون العمل",
+     "gazette_pages": "91",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-236",
+     "role": "retrieved",
+     "label": "المادة (٢٣٦) من قانون العمل",
+     "gazette_pages": "89",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-168",
+     "role": "retrieved",
+     "label": "المادة (١٦٨) من قانون العمل",
+     "gazette_pages": "70",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 6.23
+   }
+  },
+  "852bc57783876179": {
+   "id": "u19",
+   "question": "ما الحكم القانوني لإنهاء عقد العمل بسبب مرض العامل؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل فردية في القطاع الخاص، وهو مشمول بأحكام قانون العمل ولا ينتمي للفئات المستثناءة.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يُحظر على صاحب العمل إنهاء عقد العامل بسبب مرض العامل إلا إذا استنفد العامل إجازاته المرضية وما تبقى من متجمد إجازاته السنوية المستحقة له، وذلك مع عدم الإخلال بأحكام قانون التأمينات الاجتماعية والمعاشات. ويجب على صاحب العمل أن يخطر العامل برغبته في إنهاء العقد قبل مضى خمسة عشر يومًا من تاريخ استنفاد العامل لإجازاته. فإذا شفى العامل قبل تمام الإخطار، امتنع على صاحب العمل إنهاء العقد لمرض العامل، وفقًا لما تنص عليه المادة (١٧٣) من قانون العمل.",
+   "cited_articles": [
+    "labour-173"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-173",
+     "role": "retrieved",
+     "label": "المادة (١٧٣) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-170",
+     "role": "retrieved",
+     "label": "المادة (١٧٠) من قانون العمل",
+     "gazette_pages": "71",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-168",
+     "role": "retrieved",
+     "label": "المادة (١٦٨) من قانون العمل",
+     "gazette_pages": "70",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-157",
+     "role": "retrieved",
+     "label": "المادة (١٥٧) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-133",
+     "role": "retrieved",
+     "label": "المادة (١٣٣) من قانون العمل",
+     "gazette_pages": "57",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.2,
+    "llm": 2.61
+   }
+  },
+  "df94c6cb26fdb974": {
+   "id": "u20",
+   "question": "ماذا يحدث لعقد العمل محدد المدة إذا بلغ العامل سن الستين قبل انتهاء مدة العقد؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v1",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل فردية في القطاع الخاص، ولا ينطبق عليه أي من استثناءات المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا بلغ العامل سن الستين، يجوز لصاحب العمل إنهاء العقد ما لم يكن العقد محدد المدة وكانت مدته تمتد إلى ما بعد بلوغه هذه السن، وفى هذه الحالة لا ينتهى العقد إلا بانقضاء مدته، وفقاً لما نصت عليه المادة (١٧١) من قانون العمل.",
+   "cited_articles": [
+    "labour-171"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-171",
+     "role": "retrieved",
+     "label": "المادة (١٧١) من قانون العمل",
+     "gazette_pages": "71",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-87",
+     "role": "retrieved",
+     "label": "المادة (٨٧) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-154",
+     "role": "retrieved",
+     "label": "المادة (١٥٤) من قانون العمل",
+     "gazette_pages": "66-67",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-172",
+     "role": "retrieved",
+     "label": "المادة (١٧٢) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 7.5
+   }
+  },
+  "87dee986f817f4c3": {
+   "id": "u01",
+   "question": "لو أنا شغال 9 ساعات في اليوم، هل ده قانوني؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل لدى صاحب العمل ولا ينتمي للفئات المستثناة في المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز تشغيل العامل تشغيلاً فعليًا أكثر من ثمانى ساعات في اليوم، طبقًا لما تنص عليه المادة (١١٧) من قانون العمل. ومع ذلك، تجيز المادة (١٢١) من قانون العمل لصاحب العمل عدم التقيد بهذا الحد في حال مواجهة ضرورات عمل غير عادية أو ظروف استثنائية، بشرط إبلاغ الجهة الإدارية المختصة خلال سبعة أيام، واستحقاق العامل أجرًا إضافيًا عن ساعات العمل الإضافية لا يقل عن الأجر مضافًا إليه (٣٥٪) عن ساعة العمل النهارية أو (٧٠٪) عن ساعة العمل الليلية، وألا تزيد ساعات وجود العامل بالمنشأة على اثنتى عشرة ساعة. ولا تذكر المواد المتاحة تفاصيل أخرى حول طبيعة الاتفاقات الداخلية للعمل.",
+   "cited_articles": [
+    "labour-117",
+    "labour-121"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-117",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٧) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 6.72
+   }
+  },
+  "e2209b240cde3564": {
+   "id": "u02",
+   "question": "لو صاحب الشغل رفض يديني إجازتي السنوية، هل من حقه يعمل كده؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل خاصة وإجازة سنوية وهي من أحكام قانون العمل العادي وليست من الفئات المستستناة بنص المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز لصاحب العمل رفض إعطاء العامل إجازته السنوية المطلوبة بالطريقة القانونية، حيث يحدد صاحب العمل مواعيد الإجازة السنوية حسب مقتضيات العمل وظروفه، ولا يجوز قطعها إلا لأسباب قوية تقتضيها مصلحة العمل وفقاً للمادة (١٢٥) من قانون العمل. كما تبين المادة (١٢٥) أن العامل يلتزم بالقيام بالإجازة في التاريخ والمدة اللذين حددهما صاحب العمل وتم إخطاره بهما، وإذا رفض العامل كتابة القيام بالإجازة سقط حقه في اقتضاء مقابلها. وفي جميع الأحوال، يجب أن يحصل العامل على إجازة سنوية مدتها خمسة عشر يومًا، منها ستة أيام متصلة على الأقل، ويلتزم صاحب العمل بتسوية رصيد الإجازات أو الأجر المقابل له كل ثلاث سنوات على الأكثر، وإذا انتهت علاقة العمل قبل استنفاد العامل رصيد إجازته السنوية استحق الأجر المقابل لهذا الرصيد طبقاً للمادة (١٢٥) من قانون العمل. علما بأن المواد المتاحة لا تتناول وجود عقوبة جنائية مباشرة تقع على صاحب العمل في حال رفضه منح الإجازة سوى ما يتعلق بحق العامل في أجرها أو تسوية رصيدها.",
+   "cited_articles": [
+    "issuance-1",
+    "labour-125"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-127",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٧) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-129",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٩) من قانون العمل",
+     "gazette_pages": "56",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-124",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٤) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 43.42
+   }
+  },
+  "017d9750e8801ae3": {
+   "id": "u03",
+   "question": "هل صاحب الشغل يقدر يشغلني فترة اختبار من غير ما تكون محددة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل لدى صاحب عمل خاص وتخضع علاقته لقانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "تحدد فترة الاختبار في عقد العمل لمدة لا تزيد على ثلاثة أشهر، ولا يجوز تعيين العامل تحت الاختبار أكثر من مرة واحدة لدى صاحب عمل واحد بحسب المادة (٩٠) من قانون العمل.",
+   "cited_articles": [
+    "labour-90"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-90",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٠) من قانون العمل",
+     "gazette_pages": "43",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "issuance-6",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة السادسة من مواد الإصدار",
+     "gazette_pages": "3-4",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-126",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٦) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-1",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١) من قانون العمل",
+     "gazette_pages": "6-11",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.25,
+    "llm": 12.93
+   }
+  },
+  "b1ce168287ec5321": {
+   "id": "u04",
+   "question": "لو واحدة حامل وبتشتغل، هل الشركة ممكن تجبرها تشتغل ساعات إضافية؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "العاملة تعمل لدى صاحب العمل الخاص ولا تنطبق عليها حالات الاستثناء.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز لصاحب العمل إلزام العاملة الحامل بساعات عمل إضافية طوال مدة الحمل وحتى نهاية ستة أشهر من تاريخ الوضع، وذلك وفقًا لما تنص عليه المادة (٥٤) من قانون العمل.",
+   "cited_articles": [
+    "labour-54"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-56",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٦) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-54",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٤) من قانون العمل",
+     "gazette_pages": "31",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-59",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٩) من قانون العمل",
+     "gazette_pages": "33",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 10.57
+   }
+  },
+  "901915c31335bb99": {
+   "id": "u05",
+   "question": "لو اشتغلت 6 أيام متواصلين، هل لازم آخد يوم إجازة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بساعات العمل والراحة الأسبوعية للعامل في القطاع الخاص، ولا ينطبق عليه أي من استثناءات المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "نعم، يجب تنظيم العمل بالمنشأة بحيث يحصل كل عامل على راحة أسبوعية لا تقل عن أربع وعشرين ساعة كاملة بعد ستة أيام عمل متصلة على الأكثر، وفي جميع الأحوال تكون الراحة الأسبوعية مدفوعة الأجر، وذلك وفقاً لما نصت عليه المادة (١٢٠) من قانون العمل. واستثناء من ذلك، يجوز في الأماكن البعيدة عن العمران أو الأعمال التي تتطلب استمرار العمل تجميع الراحات الأسبوعية المستحقة للعامل عن مدة لا تجاوز ثمانية أسابيع وفقاً لقواعد محددة.",
+   "cited_articles": [
+    "labour-120"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-120",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٠) من قانون العمل",
+     "gazette_pages": "52-53",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-124",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٤) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 4.13
+   }
+  },
+  "52555ae7d81076e6": {
+   "id": "u06",
+   "question": "لو أنا عايز أسيب شغلي، لازم أبلغ الشركة قبلها بمدة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بإنهاء علاقة العمل من جانب العامل لدى صاحب عمل خاص، وهو ما يخضع لأحكام قانون العمل ولا تنطبق عليه استثناءات المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا كان عقد العمل غير محدد المدة وأراد أحد الطرفين إنهاءه، فيجب إخطار الطرف الآخر كتابة قبل الإنهاء بثلاثة أشهر وفقًا للمادة (١٥٦) من قانون العمل. أما في حالة الاستقالة، فيجب على العامل أن يقدم استقالته كتابة وتكون موقعة منه أو من وكيله الخاص ومعتمدة من الجهة الإدارية المختصة، وعليه أن يستمر في العمل إلى أن تبت جهة عمله في الاستقالة خلال عشرة أيام من تاريخ تقديمها، وإلا اعتبرت مقبولة بفوات هذه المدة وفقًا للمادة (١٦٧) من قانون العمل. ولا تذكر المواد المتاحة تفاصيل أخرى حول طرق الإنهاء الأخرى.",
+   "cited_articles": [
+    "labour-156",
+    "labour-167"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-156",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٦) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-232",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٣٢) من قانون العمل",
+     "gazette_pages": "89",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-260",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٦٠) من قانون العمل",
+     "gazette_pages": "99",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-173",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٣) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-167",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٦٧) من قانون العمل",
+     "gazette_pages": "70",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 3.64
+   }
+  },
+  "c3e17facbc7700c2": {
+   "id": "u07",
+   "question": "لو الشركة فصلتني من غير سبب مشروع، أقدر أطالب بتعويض؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل لدى صاحب العمل الخاص ولم يتبين أنه من الفئات المستستناة وفق المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا أنهى صاحب العمل العقد غير محدد المدة لسبب غير مشروع، كان لك الحق فى تعويض عما أصابك من ضرر بسبب هذا الإنهاء بما لا يقل عن أجر شهرين عن كل سنة من سنوات الخدمة، ولا يخل ذلك بحقك فى المطالبة بباقى حقوقك المقررة قانونًا، وذلك وفقًا لما تنص عليه المادة (١٦٥) من قانون العمل. ولا تذكر المواد المتاحة تفاصيل أخرى حول التعويض في العقود محدودة المدة.",
+   "cited_articles": [
+    "labour-165"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-165",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٦٥) من قانون العمل",
+     "gazette_pages": "69",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-150",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٠) من قانون العمل",
+     "gazette_pages": "65",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-241",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٤١) من قانون العمل",
+     "gazette_pages": "91",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-148",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٤٨) من قانون العمل",
+     "gazette_pages": "63-64",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-151",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥١) من قانون العمل",
+     "gazette_pages": "65-66",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 7.55
+   }
+  },
+  "0c97169e8ea812d0": {
+   "id": "u08",
+   "question": "لو صاحب الشغل طلب مني أشتغل ساعات زيادة، هل من حقي أرفض أو أطلب مقابل؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل لدى صاحب عمل خاص ولا ينطبق عليه أي استثناء من استثناءات مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يجوز لصاحب العمل عدم التقيد بالأحكام الخاصة بساعات العمل لمواجهة ضرورات عمل غير عادية أو ظروف استثنائية بشرط إبلاغ الجهة الإدارية خلال سبعة أيام وفقا لما تنصه المادة (١٢١) من قانون العمل. ويستحق العامل في هذه الحالة أجرًا عن ساعات التشغيل الإضافية بالإضافة إلى أجره الأصلي حسبما يتم الاتفاق عليه في عقد العمل الفردي أو الجماعي، بحيث لا يقل عن الأجر الذي يستحقه العامل مضافًا إليه (٣٥٪) عن ساعة العمل النهارية، و(٧٠٪) عن ساعة العمل الليلية تحسب على أساس أجر ساعة عمله الأصلية. فإذا وقع التشغيل في يوم الراحة استحق العامل مثل أجره تعويضًا عن هذا اليوم، ويمنحه صاحب العمل يومًا آخر عوضًا عنه خلال الأسبوع التالي، وفي جميع الأحوال لا تزيد ساعات وجود العامل بالمنشأة على اثنتي عشرة ساعة طبقًا للمادة (١٢١) من قانون العمل. أما عن حق الرفض الصريح لساعات العمل الإضافية، فلا تتناول المواد المتاحة هذه المسألة تفصيلًا.",
+   "cited_articles": [
+    "labour-121"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-123",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٣) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-110",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٠) من قانون العمل",
+     "gazette_pages": "50",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-96",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٦) من قانون العمل",
+     "gazette_pages": "45-46",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 98.31
+   }
+  },
+  "f40bb6f282a3afa3": {
+   "id": "u09",
+   "question": "لو أنا شغال في شركة من غير عقد مكتوب، هل كده معنديش حقوق؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل لدى صاحب عمل خاص ولا ينطبق عليه أي من استثناءات نطاق التطبيق.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا، عدم وجود عقد مكتوب لا يمنعك من الحصول على حقوقك؛ حيث نصت المادة (٨٨) من قانون العمل على أنه يُعتبر عقد العمل غير محدد المدة منذ إبرامه إذا كان غير مكتوب، كما نصت المادة (٨٩) من قانون العمل على أنه إذا لم يوجد عقد مكتوب فيكون لكل من العامل وصاحب العمل الحق في إثبات علاقة العمل ومدتها وجميع الحقوق المترتبة عليها بطرق الإثبات كافة. علما بأن المواد المتاحة لا تذكر تفاصيل العقوبات المحددة لصاحب العمل لعدم تحرير العقد.",
+   "cited_articles": [
+    "labour-88",
+    "labour-89"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-75",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٧٥) من قانون العمل",
+     "gazette_pages": "37",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-89",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٩) من قانون العمل",
+     "gazette_pages": "43",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-97",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٧) من قانون العمل",
+     "gazette_pages": "46",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-99",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٩) من قانون العمل",
+     "gazette_pages": "46",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 44.93
+   }
+  },
+  "fb17f7493c949a26": {
+   "id": "u10",
+   "question": "لو موظفة في إجازة وضع، هل الشركة تقدر تنهي عقدها؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السائلة تعمل لدى صاحب عمل خاص ولا ينطبق عليها أي من استثناءات المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "بحسب المادة (٥٥) من قانون العمل، يُحظر فصل العاملة أو إنهاء خدمتها أثناء إجازة الوضع، كما يُحظر فصلها أو إنهاء خدمتها عقب عودتها من هذه الإجازة، ما لم يثبت صاحب العمل أن الفصل أو إنهاء الخدمة لسبب مشروع. كما نصت المادة ذاتها على أن العاملة بعد انتهاء إجازة الوضع لها الحق فى العودة إلى وظيفتها أو وظيفة مماثلة دون الإخلال بمزايا وظيفتها الأصلية.",
+   "cited_articles": [
+    "labour-55"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-127",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٧) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-173",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٣) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-157",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٧) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 9.19
+   }
+  },
+  "9397c199062bc7cb": {
+   "id": "u11",
+   "question": "ما الحد الأقصى لساعات العمل الفعلية التي يجوز تشغيل العامل خلالها وفقًا لقانون العمل المصري رقم 14 لسنة 2025؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السائل يسأل عن ساعات العمل العامة في قانون العمل دون الإشارة إلى جهة عمل مستثناة.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقًا لـ المادة (١١٧) من قانون العمل، لا يجوز تشغيل العامل تشغيلًا فعليًا أكثر من ثماني ساعات في اليوم، أو ثمان وأربعين ساعة في الأسبوع، ولا تدخل فيها الفترات المخصصة لتناول الطعام والراحة. كما يجوز بقرار من الوزير المختص تخفيض الحد الأقصى لساعات العمل لبعض فئات العمال، أو في بعض الصناعات أو الأعمال التي يحددها. وما لا تذكره هذه المادة هو تفاصيل استثناء بعض الفئات المحددة في مواد أخرى.",
+   "cited_articles": [
+    "labour-117"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-117",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٧) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-123",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٣) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 10.81
+   }
+  },
+  "7d72183a60561f19": {
+   "id": "u12",
+   "question": "ما الشروط القانونية المتعلقة بإجازة الوضع التي تستحقها العاملة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v2",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بحقوق العاملة المتعلقة بإجازة الوضع في قانون العمل، وهي فئة تخضع لأحكام القانون وليست من الفئات المستثناة.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقًا للمادة (٥٤) من قانون العمل، تستحق العاملة إجازة وضع لمدة أربعة أشهر تشمل المدة التي تسبق الوضع والتي تليه، بشرط ألا تقل مدة هذه الإجازة بعد الوضع عن خمسة وأربعين يومًا. وللحصول على هذه الإجازة، يجب أن تقدم العاملة شهادة طبية مبينًا بها التاريخ الذي يرجح حصول الوضع فيه. وتكون هذه الإجازة مدفوعة الأجر، ولا تستحق العاملة هذه الإجازة لأكثر من ثلاث مرات طوال مدة خدمتها.",
+   "cited_articles": [
+    "labour-54"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-54",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٤) من قانون العمل",
+     "gazette_pages": "31",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-129",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٩) من قانون العمل",
+     "gazette_pages": "56",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-57",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٧) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.21,
+    "llm": 10.58
+   }
+  },
+  "69f1f4cda3829544": {
+   "id": "u01",
+   "question": "لو أنا شغال 9 ساعات في اليوم، هل ده قانوني؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بساعات العمل لعامل في القطاع الخاص وهو ما يدخل في نطاق تطبيق قانون العمل طبقاً للمادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقًا للمادة (١١٧) من قانون العمل، لا يجوز تشغيل العامل تشغيلًا فعليًا أكثر من ثماني ساعات في اليوم، أو ثمان وأربعين ساعة في الأسبوع، ولا تدخل في ذلك الفترات المخصصة لتناول الطعام والراحة. ومع ذلك، يجوز لصاحب العمل عدم التقيد بهذا الحد إذا كان التشغيل بقصد مواجهة ضرورات عمل غير عادية أو ظروف استثنائية بشرط إبلاغ الجهة الإدارية المختصة خلال سبعة أيام بمبررات التشغيل الإضافي والمدة اللازمة، وفي هذه الحالة يستحق العامل أجرًا عن ساعات التشغيل الإضافية مضافًا إليه نسبة لا تقل عن (٣٥٪) عن ساعة العمل النهارية أو (٧٠٪) عن ساعة العمل الليلية بحسب الأحوال طبقًا للمادة (١٢١) من قانون العمل. ووضح القانون أن الحد الأقصى لوجود العامل بالمنشأة في هذه الظروف الاستثنائية لا يجوز أن يزيد على اثنتي عشرة ساعة طبقًا للمادة (١٢١) من قانون العمل. أما ما عدا ذلك من تفاصيل أخرى حول طبيعة عملك أو وجود اتفاقيات خاصة فلا تذكره المواد المرفقة.",
+   "cited_articles": [
+    "issuance-1",
+    "labour-117",
+    "labour-121"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-117",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٧) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 100.73
+   }
+  },
+  "00fdf6d6efca05ec": {
+   "id": "u02",
+   "question": "لو صاحب الشغل رفض يديني إجازتي السنوية، هل من حقه يعمل كده؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل في القطاع الخاص بشأن الإجازات السنوية، وهي مسألة ينظمها قانون العمل ولا تخضع للاستثناءات الواردة في المادة الأولى من مواد الإصدار.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يحدد صاحب العمل مواعيد الإجازة السنوية حسب مقتضيات العمل وظروفه، ولا يجوز قطعها إلا لأسباب قوية تقتضيها مصلحة العمل وفقًا لما نصت عليه المادة (١٢٥) من قانون العمل. كما يلتزم صاحب العمل بمنح العامل إجازة سنوية بأجر حسب المدد المحددة قانونًا (المادة (١٢٤) من قانون العمل)، ولا يجوز للعامل النزول عن إجازته، ويثبت سقوط حق العامل في المقابل النقدي للإجازة إذا رفض كتابة القيام بها بعد إخطاره بالتاريخ والمدة اللذين حددهما صاحب العمل (المادة (١٢٥) من قانون العمل). ولا تتناول النصوص المتاحة تفاصيل أخرى حول إجراءات الشكوى إذا امتنع صاحب العمل عن منح الإجازة تعنتًا.",
+   "cited_articles": [
+    "issuance-1",
+    "labour-124",
+    "labour-125"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-127",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٧) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-129",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٩) من قانون العمل",
+     "gazette_pages": "56",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-124",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٤) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.28,
+    "llm": 39.07
+   }
+  },
+  "dbb388c7c1915c3a": {
+   "id": "u03",
+   "question": "هل صاحب الشغل يقدر يشغلني فترة اختبار من غير ما تكون محددة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل فردية وفترة الاختبار، وهي مسألة ينظمها قانون العمل ولا يخضع السائل للاستثناءات.",
+   "answerable": true,
+   "refused": false,
+   "answer": "تحدد فترة الاختبار فى عقد العمل لمدة لا تزيد على ثلاثة أشهر، ولا يجوز تعيين العامل تحت الاختبار أكثر من مرة واحدة لدى صاحب عمل واحد وفقًا لما تنص عليه المادة (٩٠) من قانون العمل.",
+   "cited_articles": [
+    "labour-90"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-90",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٠) من قانون العمل",
+     "gazette_pages": "43",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "issuance-6",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة السادسة من مواد الإصدار",
+     "gazette_pages": "3-4",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-126",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٦) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-1",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١) من قانون العمل",
+     "gazette_pages": "6-11",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 6.0
+   }
+  },
+  "e75e1b4545c04c91": {
+   "id": "u04",
+   "question": "لو واحدة حامل وبتشتغل، هل الشركة ممكن تجبرها تشتغل ساعات إضافية؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السائلة تعمل لدى صاحب العمل الخاص ولا تنطبق عليها فئات الاستثناء.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز لصاحب العمل إلزام العاملة الحامل بساعات عمل إضافية طوال مدة الحمل وحتى نهاية ستة أشهر من تاريخ الوضع، بحسب ما نصت عليه المادة (٥٤) من قانون العمل.",
+   "cited_articles": [
+    "labour-54"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-56",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٦) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-54",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٤) من قانون العمل",
+     "gazette_pages": "31",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-59",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٩) من قانون العمل",
+     "gazette_pages": "33",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 4.35
+   }
+  },
+  "3f4309db98955dc3": {
+   "id": "u05",
+   "question": "لو اشتغلت 6 أيام متواصلين، هل لازم آخد يوم إجازة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بتنظيم الراحة الأسبوعية للعامل في القطاع الخاص وهو من نطاق تطبيق قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "نعم، يجب تنظيم العمل بالمنشأة بحيث يحصل كل عامل على راحة أسبوعية لا تقل عن أربع وعشرين ساعة كاملة بعد ستة أيام عمل متصلة على الأكثر، وتكون هذه الراحة الأسبوعية مدفوعة الأجر، وذلك وفقاً لما نصت عليه المادة (١٢٠) من قانون العمل. واستثناء من ذلك، يجوز في الأماكن البعيدة عن العمران وفي الأعمال التي تتطلب طبيعة العمل أو ظروف التشغيل استمرار العمل تجميع الراحات الأسبوعية المستحقة للعامل عن مدة لا تجاوز ثمانية أسابيع وفقاً للقواعد التي تحددها لائحة تنظيم العمل والجزاءات أو قواعد المنشأة.",
+   "cited_articles": [
+    "labour-120"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-120",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٠) من قانون العمل",
+     "gazette_pages": "52-53",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-124",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٤) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 109.83
+   }
+  },
+  "7df57c9e93e2ec44": {
+   "id": "u06",
+   "question": "لو أنا عايز أسيب شغلي، لازم أبلغ الشركة قبلها بمدة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بإنهاء علاقة العمل الفردية من جانب العامل (الاستقالة)، وهو من الموضوعات التي ينظمها قانون العمل للعاملين بالقطاع الخاص.",
+   "answerable": true,
+   "refused": false,
+   "answer": "نعم، إذا أردت تقديم استقالتك، فيجب أن تقدمها كتابة لصاحب العمل بشرط أن تكون موقعة منك أو من وكيلك الخاص ومعتمدة من الجهة الإدارية المختصة، ووفقاً لما ورد في المادة (١٦٧) من قانون العمل، عليك أن تستمر في العمل إلى أن تبت جهة عملك في الاستقالة خلال عشرة أيام من تاريخ تقديمها، وإلا تعتبر مقبولة بفوات هذه المدة. ولا تنتهي خدمتك إلا بالقرار الصادر بقبول الاستقالة أو بفوات مدة العشرة أيام. ولم تذكر المواد المتاحة تفاصيل أخرى بشأن حالات إنهاء العمل من جانب العامل بخلاف الاستقالة.",
+   "cited_articles": [
+    "labour-167"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-156",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٦) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-232",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٣٢) من قانون العمل",
+     "gazette_pages": "89",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-260",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٦٠) من قانون العمل",
+     "gazette_pages": "99",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-173",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٣) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-167",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٦٧) من قانون العمل",
+     "gazette_pages": "70",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.29,
+    "llm": 6.08
+   }
+  },
+  "35243d803de70c1e": {
+   "id": "u07",
+   "question": "لو الشركة فصلتني من غير سبب مشروع، أقدر أطالب بتعويض؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل فردية وإنهاء العقد دون سبب مشروع، وهو أمر تسري عليه أحكام قانون العمل ولا يوجد ما يستثني السائل بناء على المعطيات.",
+   "answerable": true,
+   "refused": false,
+   "answer": "نعم، إذا أنهى صاحب العمل العقد غير محدد المدة لسبب غير مشروع، يكون للعامل الحق فى تعويض عما أصابه من ضرر بسبب هذا الإنهاء بما لا يقل عن أجر شهرين عن كل سنة من سنوات الخدمة، ولا يخل ذلك بحق العامل فى المطالبة بباقى حقوقه المقررة قانونًا، وذلك طبقًا لما نصت عليه المادة (١٦٥) من قانون العمل.",
+   "cited_articles": [
+    "labour-165"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-165",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٦٥) من قانون العمل",
+     "gazette_pages": "69",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-150",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٠) من قانون العمل",
+     "gazette_pages": "65",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-241",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٤١) من قانون العمل",
+     "gazette_pages": "91",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-148",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٤٨) من قانون العمل",
+     "gazette_pages": "63-64",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-151",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥١) من قانون العمل",
+     "gazette_pages": "65-66",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 9.93
+   }
+  },
+  "3f2033c6e4331e88": {
+   "id": "u08",
+   "question": "لو صاحب الشغل طلب مني أشتغل ساعات زيادة، هل من حقي أرفض أو أطلب مقابل؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل لدى صاحب عمل خاص ولا ينتمي للفئات المستثناة ولا يسأل عن موضوع غير متعلق بقانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يجوز لصاحب العمل تشغيل العامل ساعات إضافية لمواجهة ضرورات عمل غير عادية أو ظروف استثنائية بشرط إبلاغ الجهة الإدارية المختصة خلال سبعة أيام بمبررات التشغيل والمدة اللازمة، على ألا تزيد ساعات وجود العامل بالمنشأة على اثنتى عشرة ساعة (المادة (١٢١) من قانون العمل). وفي هذه الحالة، يستحق العامل أجرًا إضافيًا بالإضافة إلى أجره الأصلي حسبما يتم الاتفاق عليه في عقد العمل الفردي أو الجماعي، بشرط ألا يقل عن الأجر مضافًا إليه (٣٥٪) عن ساعة العمل النهارية، و(٧٠٪) عن ساعة العمل الليلية، فإذا وقع التشغيل في يوم الراحة استحق العامل مثل أجره تعويضًا عن هذا اليوم ويمنحه صاحب العمل يومًا آخر عوضًا عنه خلال الأسبوع التالي (المادة (١٢١) من قانون العمل). أما عن حق الرفض المطلق للتشغيل الإضافي فلا تذكره المواد المتاحة.",
+   "cited_articles": [
+    "labour-121"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-121",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢١) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-123",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٣) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-110",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٠) من قانون العمل",
+     "gazette_pages": "50",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-96",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٦) من قانون العمل",
+     "gazette_pages": "45-46",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 44.15
+   }
+  },
+  "755750e2d1a623d2": {
+   "id": "u09",
+   "question": "لو أنا شغال في شركة من غير عقد مكتوب، هل كده معنديش حقوق؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل لدى صاحب عمل خاص (شركة) وليست جهة حكومية أو خدمة منزلية، وبالتالي تسري عليه أحكام قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا، عدم وجود عقد مكتوب لا يضيع حقوقك؛ حيث نصت المادة (٨٨) من قانون العمل على أن عقد العمل يُعتبر غير محدد المدة منذ إبرامه إذا كان غير مكتوب. كما نصت المادة (٨٩) من قانون العمل على أنه إذا لم يوجد عقد مكتوب فيكون لكل من العامل وصاحب العمل الحق في إثبات علاقة العمل، ومدتها، وجميع الحقوق المترتبة عليها بطرق الإثبات كافة.",
+   "cited_articles": [
+    "labour-88",
+    "labour-89"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-75",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٧٥) من قانون العمل",
+     "gazette_pages": "37",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-89",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٩) من قانون العمل",
+     "gazette_pages": "43",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-97",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٧) من قانون العمل",
+     "gazette_pages": "46",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-99",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٩) من قانون العمل",
+     "gazette_pages": "46",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 6.3
+   }
+  },
+  "76265727f81861fe": {
+   "id": "u10",
+   "question": "لو موظفة في إجازة وضع، هل الشركة تقدر تنهي عقدها؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السائلة تعمل لدى جهة خاصة (شركة) وليست من الفئات المستثناة مثل عمال الخدمة المنزلية أو العاملين بأجهزة الدولة، وموضوع السؤال يتعلق بإنهاء عقد العاملة أثناء إجازة الوضع وهو منظم في قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يحظر قانون العمل فصل العاملة أو إنهاء خدمتها أثناء إجازة الوضع، بحسب ما نصت عليه المادة (٥٥) من قانون العمل.",
+   "cited_articles": [
+    "labour-55"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-127",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٧) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-173",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٣) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-157",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٧) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 5.46
+   }
+  },
+  "b8e3ce895478175c": {
+   "id": "u11",
+   "question": "ما الحد الأقصى لساعات العمل الفعلية التي يجوز تشغيل العامل خلالها وفقًا لقانون العمل المصري رقم 14 لسنة 2025؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بساعات العمل الفعلية للعامل في القطاع الخاص وهي مسألة ينظمها قانون العمل وتسري عليه أحكامه.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز تشغيل العامل تشغيلاً فعليًا أكثر من ثمانى ساعات فى اليوم، أو ثمان وأربعين ساعة فى الأسبوع، ولا تدخل فيها الفترات المخصصة لتناول الطعام والراحة، وفقاً لما نصت عليه المادة (١١٧) من قانون العمل. ومع ذلك، لا تذكر المواد المتاحة تفاصيل أخرى تتجاوز هذا الحد العام إلا ما يتعلق ببعض الفئات المستثناة أو فترات الراحة والأطفال.",
+   "cited_articles": [
+    "labour-117"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-117",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٧) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-65",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٦٥) من قانون العمل",
+     "gazette_pages": "34",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-118",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٨) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-123",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٣) من قانون العمل",
+     "gazette_pages": "54",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 4.14
+   }
+  },
+  "6fb2d4b60b4a96fe": {
+   "id": "u12",
+   "question": "ما الشروط القانونية المتعلقة بإجازة الوضع التي تستحقها العاملة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بحقوق العاملة في إجازة الوضع وفقاً لقانون العمل ولا ينطبق عليه أي من استثناءات نطاق التطبيق.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقاً لما ورد في المادة (٥٤) من قانون العمل، تستحق العاملة إجازة وضع بالشروط الآتية: ١- أن تكون مدة الإجازة أربعة أشهر تشمل المدة التي تسبق الوضع والتي تليه، على ألا تقل مدة هذه الإجازة بعد الوضع عن خمسة وأربعين يوماً. ٢- أن تقدم العاملة شهادة طبية يبين بها التاريخ الذي يرجح حصول الوضع فيه. ٣- أن تكون هذه الإجازة مدفوعة الأجر (مع خصم ما يلتزم صاحب العمل بأدائه من تعويض عن الأجر وفقاً لقانون التأمينات الاجتماعية والمعاشات). ٤- ألا تستحق العاملة هذه الإجازة لأكثر من ثلاث مرات طوال مدة خدمتها. ولا تذكر المواد المتاحة تفاصيل أخرى تتجاوز هذه الشروط.",
+   "cited_articles": [
+    "labour-54"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-54",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٤) من قانون العمل",
+     "gazette_pages": "31",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-125",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٥) من قانون العمل",
+     "gazette_pages": "55",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-129",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٩) من قانون العمل",
+     "gazette_pages": "56",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-57",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٧) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.23,
+    "llm": 8.52
+   }
+  },
+  "bcca206e97f7cbbf": {
+   "id": "u13",
+   "question": "ما المدة القانونية للإخطار عند إنهاء عقد العمل غير محدد المدة؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بمدة الإخطار لإنهاء عقد العمل وهي مسألة ينظمها قانون العمل لغير المستثنى.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا كان عقد العمل غير محدد المدة، جاز لأي من طرفيه إنهاؤه بشرط أن يخطر الطرف الآخر كتابة قبل الإنهاء بثلاثة أشهر، وذلك وفقًا لما تنص عليه المادة (١٥٦) من قانون العمل.",
+   "cited_articles": [
+    "labour-156"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-156",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٦) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-164",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٦٤) من قانون العمل",
+     "gazette_pages": "69",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-158",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٨) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-160",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٦٠) من قانون العمل",
+     "gazette_pages": "68",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.21,
+    "llm": 53.35
+   }
+  },
+  "16fb29ade0c51a11": {
+   "id": "u14",
+   "question": "هل يجوز تحديد سن التقاعد للعامل بأقل من ستين عامًا؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بأحكام قانون العمل الخاصة بسن التقاعد لعامل يعمل لدى صاحب عمل خاص.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا يجوز تحديد سن للتقاعد تقل عن ستين سنة، وفقاً لما تنص عليه المادة (١٧١) من قانون العمل. ومع ذلك، تجدر الإشارة إلى أن المواد المتاحة لا تتناول تفاصيل استثناءات سن التقاعد إن وجدت.",
+   "cited_articles": [
+    "labour-171"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-171",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧١) من قانون العمل",
+     "gazette_pages": "71",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-172",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٢) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-28",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٨) من قانون العمل",
+     "gazette_pages": "21",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-61",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٦١) من قانون العمل",
+     "gazette_pages": "33",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-273",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٧٣) من قانون العمل",
+     "gazette_pages": "104",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 7.19
+   }
+  },
+  "9aa201c5454d8c1a": {
+   "id": "u15",
+   "question": "ما الحكم القانوني إذا استمر العامل في أداء عمله دون وجود عقد عمل مكتوب؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة العمل وعدم وجود عقد مكتوب والاستمرار في العمل، وهي أمور ينظمها قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "إذا لم يوجد عقد مكتوب أو لم ينص العقد على مدته، أو إذا كان العقد مبرمًا لمدة محددة واستمر الطرفان في تنفيذه بعد انتهاء المدة دون اتفاق مكتوب بينهما، يُعتبر عقد العمل غير محدد المدة منذ إبرامه وفقاً للمادة (٨٨) من قانون العمل. ويكون لكل من العامل وصاحب العمل الحق في إثبات علاقة العمل ومدتها وجميع الحقوق المترتبة عليها بكافة طرق الإثبات وفقاً للمادتين (٨٩) و(٩٩) من قانون العمل.",
+   "cited_articles": [
+    "labour-88",
+    "labour-89",
+    "labour-99"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-1",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١) من قانون العمل",
+     "gazette_pages": "6-11",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-99",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٩٩) من قانون العمل",
+     "gazette_pages": "46",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-89",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٩) من قانون العمل",
+     "gazette_pages": "43",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-44",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٤٤) من قانون العمل",
+     "gazette_pages": "28",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 3.24
+   }
+  },
+  "8626c2a46737619e": {
+   "id": "u16",
+   "question": "ما الحقوق المقررة للعاملة بعد انتهاء إجازة الوضع؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بحقوق العاملة بعد إجازة الوضع وهي مسألة ينظمها قانون العمل، ولا يوجد ما يشير إلى أن الساملة من الفئات المستستناة.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقًا للمادة (٥٥) من قانون العمل، للعاملة بعد انتهاء إجازة الوضع الحق فى العودة إلى وظيفتها أو وظيفة مماثلة لها دون الإخلال بأية مزايا كانت مقررة لوظيفتها الأصلية. كما يُحظر فصلها أو إنهاء خدمتها عقب عودتها من هذه الإجازة، ما لم يثبت صاحب العمل أن الفصل أو إنهاء الخدمة لسبب مشروع.",
+   "cited_articles": [
+    "labour-55"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-55",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٥) من قانون العمل",
+     "gazette_pages": "32",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-54",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٥٤) من قانون العمل",
+     "gazette_pages": "31",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-31",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٣١) من قانون العمل",
+     "gazette_pages": "22",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-129",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٩) من قانون العمل",
+     "gazette_pages": "56",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-120",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٠) من قانون العمل",
+     "gazette_pages": "52-53",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 66.99
+   }
+  },
+  "45732791b4bb050c": {
+   "id": "u17",
+   "question": "ما الضوابط القانونية للراحة الأسبوعية للعامل؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بضوابط الراحة الأسبوعية للعامل في قطاع العمل الخاص وهو ما يخضع لأحكام قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقًا لقانون العمل، يجب تنظيم العمل بالمنشأة بحيث يحصل كل عامل على راحة أسبوعية لا تقل عن أربع وعشرين ساعة كاملة بعد ستة أيام عمل متصلة على الأكثر، وتكون هذه الراحة مدفوعة الأجر في جميع الأحوال طبقًا للمادة (١٢٠) من قانون العمل. واستثناءً من ذلك، يجوز في الأماكن البعيدة عن العمران أو في الأعمال التي تتطلب طبيعة العمل أو ظروف التشغيل فيها استمرار العمل، تجميع الراحات الأسبوعية المستحقة للعامل عن مدة لا تجاوز ثمانية أسابيع وفقًا للقواعد التي تحددها لائحة تنظيم العمل والجزاءات أو القواعد التي تصدرها المنشأة التي يقل عدد عمالها عن عشرة عمال، مع مراعاة أن تبدأ مدة الراحات المجمعة من ساعة وصول العمال إلى أقرب موقع به مواصلات وتنتهي ساعة العودة إليه طبقًا للمادة (١٢٠) من قانون العمل. كما يلتزم صاحب العمل بأن يضع جدولاً في المداخل الرئيسية أو في مكان ظاهر بالمنشأة ببيان يوم الراحة الأسبوعية وساعات العمل وفترات الراحة المقررة لكل العاملين، وإخطار الجهة الإدارية بصورة منه أو من أي تعديل يطرأ عليه خلال سبعة أيام على الأكثر طبقًا للمادة (١٢٢) من قانون العمل.",
+   "cited_articles": [
+    "labour-120",
+    "labour-122"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-120",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٠) من قانون العمل",
+     "gazette_pages": "52-53",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-122",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٢٢) من قانون العمل",
+     "gazette_pages": "53",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-117",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٧) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-119",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١١٩) من قانون العمل",
+     "gazette_pages": "52",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-31",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٣١) من قانون العمل",
+     "gazette_pages": "22",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.21,
+    "llm": 40.69
+   }
+  },
+  "075110b6c64e1231": {
+   "id": "u18",
+   "question": "هل يجوز إنهاء عقد العمل بسبب إصابة العامل بعجز جزئي؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السؤال يتعلق بعلاقة عمل فردية في القطاع الخاص، ولا ينطبق عليه أي من استثناءات نطاق التطبيق.",
+   "answerable": true,
+   "refused": false,
+   "answer": "لا تنتهي علاقة العمل بإصابة العامل بعجز جزئي، إلا إذا ثبت عدم وجود عمل آخر لدى صاحب العمل يستطيع العامل أن يقوم به على وجه مرض. فإذا ثبت وجود هذا العمل الآخر، كان على صاحب العمل بناءً على طلب العامل كتابةً أن ينقله إلى ذلك العمل، وذلك وفقاً لما نصت عليه المادة (١٧٠) من قانون العمل.",
+   "cited_articles": [
+    "labour-170"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-170",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٠) من قانون العمل",
+     "gazette_pages": "71",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-133",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٣٣) من قانون العمل",
+     "gazette_pages": "57",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-241",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٤١) من قانون العمل",
+     "gazette_pages": "91",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-236",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٢٣٦) من قانون العمل",
+     "gazette_pages": "89",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-168",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٦٨) من قانون العمل",
+     "gazette_pages": "70",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.22,
+    "llm": 5.41
+   }
+  },
+  "6964511399c9a79b": {
+   "id": "u19",
+   "question": "ما الحكم القانوني لإنهاء عقد العمل بسبب مرض العامل؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السائل لم يحدد أنه من الفئات المستثناة (مثل العاملين بأجهزة الدولة أو عمال الخدمة المنزلية) أو أن موضوعه يخص قانونًا آخر، فيفترض سريان قانون العمل.",
+   "answerable": true,
+   "refused": false,
+   "answer": "يحظر على صاحب العمل إنهاء عقد العامل بسبب مرضه، إلا إذا استنفد العامل إجازاته المرضية وما تبقى من متجمد إجازاته السنوية المستحقة له، وذلك مع عدم الإخلال بأحكام قانون التأمينات الاجتماعية والمعاشات، وفقًا لما تنص عليه المادة (١٧٣) من قانون العمل. ويجب على صاحب العمل إخطار العامل برغبته في إنهاء العقد قبل مضى خمسة عشر يومًا من تاريخ استنفاد الإجازات، وإذا شفى العامل قبل تمام الإخطار, امتنع على صاحب العمل إنهاء العقد لمرضه طبقًا لذات المادة. ولا تتناول المواد المتاحة تفاصيل التعويضات المالية أو الإجراءات اللاحقة للإنهاء بشكل كامل.",
+   "cited_articles": [
+    "labour-173"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-173",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٣) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-170",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٠) من قانون العمل",
+     "gazette_pages": "71",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-168",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٦٨) من قانون العمل",
+     "gazette_pages": "70",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-157",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٧) من قانون العمل",
+     "gazette_pages": "67",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-133",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٣٣) من قانون العمل",
+     "gazette_pages": "57",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.29,
+    "llm": 7.28
+   }
+  },
+  "1e1f7eaf1049d085": {
+   "id": "u20",
+   "question": "ماذا يحدث لعقد العمل محدد المدة إذا بلغ العامل سن الستين قبل انتهاء مدة العقد؟",
+   "retriever": "bge-m3 fine-tuned (all pairs), no re-ranker",
+   "llm": "gemini:gemini-3.5-flash-lite",
+   "k": 5,
+   "prompt_version": "v3",
+   "scope": "covered",
+   "scope_reason": "السائل يعمل في القطاع الخاص ولا ينتمي للفئات المستثناة ولا يتعلق سؤاله بقانون آخر.",
+   "answerable": true,
+   "refused": false,
+   "answer": "وفقًا للمادة (١٧١) من قانون العمل، لا يجوز تحديد سن للتقاعد تقل عن ستين سنة، ويجوز لصاحب العمل إنهاء العقد إذا بلغ العامل سن الستين ما لم يكن العقد محدد المدة وكانت مدته تمتد إلى ما بعد بلوغه هذه السن، وفي هذه الحالة لا ينتهي العقد إلا بانقضاء مدته.",
+   "cited_articles": [
+    "labour-171"
+   ],
+   "invalid_citations": [],
+   "warnings": [],
+   "context": [
+    {
+     "article_id": "issuance-1",
+     "role": "scope",
+     "cited_by": null,
+     "label": "المادة الأولى من مواد الإصدار",
+     "gazette_pages": "2",
+     "rerank_score": null,
+     "dense_rank": null
+    },
+    {
+     "article_id": "labour-171",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧١) من قانون العمل",
+     "gazette_pages": "71",
+     "rerank_score": null,
+     "dense_rank": 1
+    },
+    {
+     "article_id": "labour-87",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٧) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 2
+    },
+    {
+     "article_id": "labour-154",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٥٤) من قانون العمل",
+     "gazette_pages": "66-67",
+     "rerank_score": null,
+     "dense_rank": 3
+    },
+    {
+     "article_id": "labour-172",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (١٧٢) من قانون العمل",
+     "gazette_pages": "72",
+     "rerank_score": null,
+     "dense_rank": 4
+    },
+    {
+     "article_id": "labour-88",
+     "role": "retrieved",
+     "cited_by": null,
+     "label": "المادة (٨٨) من قانون العمل",
+     "gazette_pages": "42",
+     "rerank_score": null,
+     "dense_rank": 5
+    }
+   ],
+   "seconds": {
+    "retrieval": 0.24,
+    "llm": 7.24
+   }
+  }
+ },
+ "judge": {
+  "37347393fee3776f": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "39e1ece4247974ef": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "888671c90d204faf": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "b5e2c61e2ed71841": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "298065519e342f07": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "8c6c6c7d0ef34aa4": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "53e8eb025836668f": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "0182cb44bdb59242": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "8e7b473543b98826": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "1803df1a8d5df568": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "21956424694b6c75": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "6779035e71c68cf1": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "8f014935dd2e2781": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "5caaa78f56612013": {
+   "verdict": "partially_consistent",
+   "missing_or_wrong": "أغفلت إجابة النظام جواز إنهاء العقد عند بلوغ سن الستين ما لم يكن محدد المدة ويمتد لما بعدها."
+  },
+  "5e01e817e266a7db": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "025d3a6039a5c0f2": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "24a501ad863a1d47": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "bfe29160af11a8aa": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "553c09c1391d4811": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "00a0cace05c4674c": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "bb3ff0ca86210c96": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "d22a73d0800e93f3": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "009110db205c1441": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "de41c185107626aa": {
+   "verdict": "partially_consistent",
+   "missing_or_wrong": "أغفلت إجابة النظام نقطة تخفيض ساعات العمل اليومية ساعة على الأقل اعتبارًا من الشهر السادس."
+  },
+  "090aa84f75f2a5cc": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "c8a39d6d735fabe2": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "ca2326850221f906": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "769c3cd664c2c78e": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "75d9a83019bfed07": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "0adc413c7f3cd53f": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "6008dc780a06a789": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "c42e65eb6f19abfe": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "de2b450d9585262e": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "3b5bdd781f9be412": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "fe01e8f2487676d2": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "86efbb0cfdbd93bc": {
+   "verdict": "partially_consistent",
+   "missing_or_wrong": "أغفلت إجابة النظام النقطة الخاصة بتخفيض ساعات العمل اليومية ساعة على الأقل اعتبارًا من الشهر السادس."
+  },
+  "65f11e527ac028a7": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "6a22dbcf28118633": {
+   "verdict": "inconsistent",
+   "missing_or_wrong": "إجابة النظام تتحدث عن الاستقالة ومدة 10 أيام، بينما الإجابة المرجعية تتحدث عن مهلة الإخطار قبل الإنهاء في العقد غير محدد المدة وهي ثلاثة أشهر."
+  },
+  "c52158f156d1e2fc": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "fe9625b1084fdf6e": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "66034fe307dffb72": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "03f6fb476acb8d8a": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "80f2ae8726a9d7e3": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "5f9c70ab116ea70d": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "9e7b65f2254a4023": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "902933dd7607fa41": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "6dc4c0b315b507fa": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "4c40d129f1cdc188": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "89ccce09a7a82cd7": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "a309841307d96cff": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "f3f395346c4c4293": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  },
+  "c8bb2332c4089109": {
+   "verdict": "consistent",
+   "missing_or_wrong": "لا شيء"
+  }
+ }
+}
